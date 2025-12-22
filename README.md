@@ -1,4 +1,4 @@
-# Git_12/2026
+# NeuroStartUp
 
 ![](./logo.png)
 
